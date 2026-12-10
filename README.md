@@ -36,6 +36,7 @@ Available classes per default:
 * `In2code\Ipandlanguageredirect\Domain\Service\IpToCountry\IpApi` - This uses the external service of ipapi.co to convert IP-addresses to a country code. Note: You can set the api key via TypoScript if you want to use more then 1000 requests a month
 * `In2code\Ipandlanguageredirect\Domain\Service\IpToCountry\LocalDatabase` - This uses the local database table `tx_ipandlanguageredirect_domain_model_iptocountry` to convert the ip address to a country - no external service, most privacy
 * `In2code\Ipandlanguageredirect\Domain\Service\IpToCountry\IpApiCom` - This uses the external service of ip-api.com to convert IP-addresses to a country code. Attention: Because https is not possible by this service all request are handled over port 80
+* `In2code\Ipandlanguageredirect\Domain\Service\IpToCountry\InternetData` - This uses the external service of [InternetData](https://internetdata.io) over https to convert IP-addresses to a country code. No API key is needed for the country
 
 Go to the extension manager settings and choose the classes that you want to use or simply add your own service. Example
 string in the extension manager settings for `ipToCountryService` could be
